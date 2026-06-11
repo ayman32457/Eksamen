@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>iTech</title>
+    <link rel="stylesheet" href="html.css">
+</head>
+<body>
+
+    <!-- Overskrift og meny -->
+    <header>
+        <h1>iTech</h1>
+        <nav id="topnav">
+            <button type="button" onclick="scrollToSection('hero')">Velkommen</button>
+            <button type="button" onclick="scrollToSection('tjenester')">Tjenester</button>
+            <button type="button" onclick="scrollToSection('omoss')">Om oss</button>
+            <button type="button" onclick="scrollToSection('kontakt')">Kontakt</button>
+            <button type="button" id="theme-toggle" aria-pressed="false">Mørk modus</button>
+        </nav>
+    </header>
+
+    <!-- Innholdet på nettsiden -->
+    <main id="content">
+        <!-- Kort velkomsttekst -->
+        <section id="hero">
+            <h2>Velkommen</h2>
+            <p>Vi tilbyr IT-support, serverdrift og nettsideutvikling for små og mellomstore bedrifter.</p>
+            <p>Vi fokuserer på raske, praktiske løsninger som er lette å vedlikeholde.</p>
+        </section>
+
+        <!-- Liste over tjenestene våre -->
+        <section id="tjenester">
+            <h2>Våre tjenester</h2>
+            <ul>
+                <li>IT-support</li>
+                <li>Serverdrift</li>
+                <li>Nettverksadministrasjon</li>
+                <li>Nettsideutvikling</li>
+            </ul>
+            <p>Eksempel: Vi tilbyr 24/7 support for kritiske systemer og daglig backup av servere.</p>
+        </section>
+
+        <!-- Litt informasjon om bedriften -->
+        <section id="omoss">
+            <h2>Om oss</h2>
+            <p>iTech er et lite team som hjelper bedrifter med enkle, stabile IT-løsninger.</p>
+            <p>Vårt team har erfaring med småbedrifter og praktisk drift av servere og nettsider.</p>
+        </section>
+
+        <!-- Kontaktinformasjon -->
+        <section id="kontakt">
+            <h2>Kontakt</h2>
+            <p>E-post: <a href="mailto:aymanboaluan@gmail.com">aymanboaluan@gmail.com</a></p>
+            <p>Telefon: <a href="tel:+4577999816">457 99 816</a></p>
+            <p>Telefon og e-post besvares normalt i arbeidstiden (man-fre).</p>
+        </section>
+    </main>
+
+    <!-- Kobler HTML-siden til JavaScript-filen -->
+    <script src="script.js"></script>
+
+</body>
+</html>
